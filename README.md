@@ -1,4 +1,4 @@
-# ML_lab1
+# ML_lab
 # Machine Learning Lab:
 
 Hi, I am Shaden Alghamdi.
